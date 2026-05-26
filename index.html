@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yuvraj Srivastava | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="outer-bg">
+
+    <!-- Launch Animation Overlay -->
+    <div id="launch-overlay">
+        <img src="pfp.png" class="animating-pfp" alt="Profile Picture">
+        <h1 class="fade-text">Yuvraj Srivastava</h1>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-container hidden">
+        <nav class="nav-links">
+            <a href="#intro"><b>About</b></a>
+            <a href="#projects"><b>Projects</b></a>
+            <a href="#cert-section"><b>Certification</b></a>
+            <a href="#footer-sec"><b>Contact</b></a>
+        </nav>
+
+        <header>
+            <img src="Code, creativity, and magic at night.png" alt="Hero Header" class="hero-image">
+        </header>
+
+        <main>
+            <!-- Introduction Section -->
+            <section class="intro-section" id="intro">
+                <h1>The Story So Far</h1>
+                <div class="bio-section">
+                    <h2>Who am I?</h2>
+                    <h3>BIO</h3>
+                    <ul>
+                        <li>This is Yuvraj Srivastava.</li>
+                        <li>BCA Student exploring the depths of OS development and the art of Pixar-inspired storytelling.</li>
+                        <li>From low-level memory management to high-level character design.</li>
+                        <li>Mastering the logic of Pointers and the magic of Pixels.</li>
+                    </ul>
+
+                    <div class="profile-footer">
+                        <img src="C_Programming_Language.svg.png" class="side-icon" alt="C Logo">
+                        <img src="terminal.jpg" class="side-icon" alt="Terminal Logo">
+                        <img src="pfp.png" class="main-profile" alt="Profile Picture" id="anchor-pfp">
+                        <img src="clapper.jpg" class="side-icon" alt="Clapper Logo">
+                        <img src="stylus-removebg-preview.png" class="side-icon" alt="Stylus Logo">
+                    </div>
+
+                    <div class="about-cta">
+                        <h3><center>Want to explore my journey in a creative way?</center></h3>
+                        <center><button onclick="openBook()">Open My Story Book</center></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Story Book Section -->
+            <section id="about-book" class="book-section">
+                <h2>My Story Book</h2>
+                <div class="book">
+                    <div class="page" id="p0">
+                        <div class ="front">
+                        <h3>Welcome</h3>
+                        <p>To My Story!</p>
+                    </div>
+                    <div class="back">
+                        <h3>Hey There!</h3>
+                        <p>Let's start with the story.</p>
+                    </div>
+                </div>
+                    <div class="page" id="p1">
+                        <div class ="front">
+                        <h3>About Me</h3>
+                        <p>I'm Yuvraj Srivastava, I belong to kanpur and currently pursuing BCA from Axis Institute Of Higher Education. I completed my HSC and SSC from Sughar Singh Academy, Koyla Nagar, Kanpur. My hobbies are programming, watching animated videos and learning different languages.</p>
+                    </div>
+                    <div class="back">
+                        <h3>More Details</h3>
+                        <p>For Introduction turn to the previous page.</p>
+                    </div>
+                </div>
+                    <div class="page" id="p2">
+                        <div class="front">
+                        <h3>Skills</h3>
+                        <p>My skills are C language, C++ language, Python, Data Structures in C , Web Development, UI Design, HTML, CSS ,Wordpress, Generative AI, Vertex AI and my 50-55 WPM Typing Speed with 100% accuracy.</p>
+                    </div>
+                    <div class="back">
+                        <h3>More Details</h3>
+                        <p>For skills turn to the previous page.</p>
+                    </div>
+                </div>
+                    <div class="page" id="p3">
+                        <div class="front">
+                        <h3>Journey</h3>
+                        <p>From learning pointers to building creative web experiences. I have been watching animated videos or cartoons since my childhood to this day which inspired me to start making my own Animated videos. One day my friend said to me you are doing BCA create something like Operating System as Indian OS are not that famous and from that day I got motivated to make my own Operating System.</p>
+                    </div>
+                        <div class="back">
+                            <h3>High Details</h3>
+                            <p>For Journey turn to the previous page.</p>
+                        </div>
+                    </div>
+                    <div class="page" id="p4">
+                        <div class="front">
+                        <h3>Goals</h3>
+                        <p>My final goal as of now is to become a developer who blends logic with creativity like combining my knowledge of programming language with the magic of pixels and make my career in it.</p>
+                        </div>
+                        <div class="back">
+                            <h3>More Details</h3>
+                            <p>For Goals turn to the previous page.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="book-controls">
+                    <button onclick="prevPage()">Previous</button>
+                    <button onclick="nextPage()">Next</button>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section id="projects" class="Projects">
+                <h2>My Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card featured">
+                        <h3>Interactive Portfolio Website</h3>
+                        <p>A creative portfolio featuring a flip-book About section, smooth animations, and modern UI design.</p>
+                        <ul>
+                            <li> Flip-book UI</li>
+                            <li> Modern Design</li>
+                            <li> Smooth Animations</li>
+                        </ul>
+                        <div class="buttons">
+                            <button>Source Code</button>
+                        </div>
+                    </div>
+                    <!-- <div class="project-card">
+                        <h3>Python Mini Projects</h3>
+                        <p>Collection of small programs demonstrating logic building.</p>
+                        <div class="buttons">
+                            <button>View</button>
+                        </div>
+                    </div> -->
+                    <div class="project-card">
+                        <h3>Edited Video</h3>
+                        <div class="video-container">
+                            <iframe width="560" height="315" 
+                                    src="https://www.youtube.com/embed/_K5r0ElLt4M"
+                                    title="YouTube Video Player" 
+                                    frameborder="0"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <h3>Animated Video</h3>
+                        <div class="video-container">
+                            <iframe width="560" height="315" 
+                                    src="https://www.youtube.com/embed/rV3SUnld5-Y"
+                                    title="YouTube Video Player" 
+                                    frameborder="0"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <h3>Animate Video</h3>
+                        <div class="video-container">
+                            <iframe width="560" height="315" 
+                                    src="https://www.youtube.com/embed/cseVLnn_ud8"
+                                    title="YouTube Video Player" 
+                                    frameborder="0"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Certifications Section -->
+            <section id="cert-section" class="certifications">
+                <h2 class="section-title">Credentials & Achievements</h2>
+                <div class="cert-grid">
+                    <!-- Vertex -->
+                    <div class="cert-card">
+                        <a href="https://www.credly.com/badges/32d0d22a-6844-40a6-a11b-1636ff1cdc97/linked_in_profile" target="_blank">
+                            <div class="cert-image-container">
+                                <img src="vertex.png" alt="Vertex AI Badge" class="cert-img badge-fix" style="height: 100px; width: 100px;">
+                            </div>
+                        </a>
+                        <h3>Vertex AI Badge</h3>
+                        <p>GOOGLE</p>
+                        <span class="cert-date">February 2026</span>
+                    </div>
+                    <!-- Typing -->
+                    <div class="cert-card">
+                        <a href="https://bot.icaidubai.org/typing-test" target="_blank">
+                            <div class="cert-image-container">
+                                <img src="typing-certificate-icai-dubai-29-03-2026 (4).png" alt="Typing Certificate" class="cert-img">
+                            </div>
+                        </a>
+                        <h3>Typing Certificate</h3>
+                        <p>ICAI Dubai</p>
+                        <span class="cert-date">April 2026</span>
+                    </div>
+                    <!-- Swayam -->
+                    <div class="cert-card">
+                        <a href="https://swayam.gov.in/mycertificates" target="_blank">
+                            <div class="cert-image-container">
+                                <img src="swayam_page-0001.jpg" alt="Swayam Certificate" class="cert-img">
+                            </div>
+                        </a>
+                        <h3>Computer System Fundamentals</h3>
+                        <p>NPTEL(Swayam)</p>
+                        <span class="cert-date">February 2026</span>
+                    </div>
+                    <!-- Wordpress -->
+                    <div class="cert-card">
+                        <a href="https://www.coursera.org/account/accomplishments/verify/FSWNB4K604UN" target="_blank">
+                            <div class="cert-image-container">
+                                <img src="wordpress.jpeg" alt="Wordpress Certificate" class="cert-img">
+                            </div>
+                        </a>
+                        <h3>Wordpress Certificate</h3>
+                        <p>Coursera</p>
+                        <span class="cert-date">February 2026</span>
+                    </div>
+                    <!-- Gen AI -->
+                    <div class="cert-card">
+                        <a href="https://lms.simplilearn.com/courses/6757/Introduction%20to%20Generative%20AI%20Studio/certificate/download-skillup" target="_blank">
+                            <div class="cert-image-container">
+                                <img src="9699658_9970765_1768033992750_page-0001.jpg" alt="Generative AI Certificate" class="cert-img">
+                            </div>
+                        </a>
+                        <h3>Generative AI Certificate</h3>
+                        <p>Simplilearn</p>
+                        <span class="cert-date">February 2026</span>
+                    </div>
+                    <div class="cert-card">
+                        <a href="https://lms.simplilearn.com/courses/6757/Introduction%20to%20Generative%20AI%20Studio/certificate/download-skillup" target="_blank">
+                            <div class="cert-image-container">
+                                <img src="Yuvraj_Srivastava_5194054_page-0001.jpg" alt="Cyber Security Certificate" class="cert-img">
+                            </div>
+                        </a>
+                        <h3>Cyber Security Certificate</h3>
+                        <p>TCS ION</p>
+                        <span class="cert-date">May 2026</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+    <footer class="footer-section" id="footer-sec">
+        <div class="footer-container">
+            <h2>Let's Connect</h2>
+            <p>Currently based in Kanpur, India.</p>
+            
+            <div class="social-links">
+                <!-- GitHub for your Source Code -->
+                <a href="https://github.com/Yuvraj-Srivastava20" target="_blank" class="social-icon github-link">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+                <!-- LinkedIn for professional networking -->
+                <a href="https://www.linkedin.com/in/yuvraj-srivastava/" target="_blank" class="social-icon linkedin-link">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+                <!-- Email -->
+                <a href="mailto:srivastavayuvaj07@gmail.com" class="social-icon email-link">
+                    <i class="fas fa-envelope"></i> Email
+                </a>
+            </div>
+    
+            <p class="copyright">&copy; 2026 Yuvraj Srivastava</p>
+        </div>
+    </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
