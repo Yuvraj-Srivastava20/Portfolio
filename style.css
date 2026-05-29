@@ -531,3 +531,17 @@ body {
     width: 100%;
     height: 100%;
 }
+.source-code-btn {
+    display: inline-block;
+    background-color: #3b82f6; /* Your blue color code */
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none; /* Removes the underline from the link */
+    font-weight: bold;
+    text-align: center;
+}
+
+.source-code-btn:hover {
+    background-color: #2563eb; /* Darkens slightly on hover for good interaction design */
+}
